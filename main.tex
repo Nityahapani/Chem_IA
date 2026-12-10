@@ -1,4 +1,4 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[11.5pt,a4paper]{article}
 \PassOptionsToPackage{table}{xcolor}
 \usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
@@ -56,17 +56,17 @@ How does the pH of the reaction medium (2, 4, 6, 7, 8) affect the photocatalytic
         \midrule
         \multicolumn{3}{l}{\textit{Dependent variable}} \\
         \midrule
-        Absorbance at $589.3\text{ nm}$ measured every $5\text{ minutes}$ & Measured using a UV-Vis spectrophotometer ($\pm 0.001$) & Tracks loss of the dye's colour over time, used to calculate the pseudo-first-order rate constant, $k$ \\
-        Rate constant, $k$ & Calculated from the gradient of $\ln(A_0/A_t)$  against time & Helps measure of degradation rate for comparison across pH \\
+        Absorbance at $589.3\text{ nm}$ measured every $5\text{ minutes}$ & Measured using a UV-Vis spectrophotometer ($\pm 0.001$) & Used to calculate the pseudo-first-order rate constant, $k$ \\
+        Rate constant, $k$ & Calculated from the gradient of $\ln(A_0/A_t)$  against time & Helps measure degradation rate for comparison across pH \\
         \midrule
         \multicolumn{3}{l}{\textit{Controlled variables}} \\
         \midrule
-        Mass of $\text{TiO}_2$ ($0.20\text{ g}$) & Weighed using an analytical balance ($\pm 0.001\text{ g}$) & Keeps the amount of catalyst available for photocatalysis the same \\
+        Mass of $\text{TiO}_2$ ($0.20\text{ g}$) & Weighed using an analytical balance ($\pm 0.001\text{ g}$) & Keeps the amount of catalyst the same \\
         Initial dye concentration ($1.0 \times 10^{-5}\text{ mol dm}^{-3}$) & Fixed by diluting a $1.0 \times 10^{-3}\text{ mol dm}^{-3}$ stock 100-fold & Same starting amount of dye is available to degrade \\
-        Initial solution volume ($100\text{ cm}^3$) & Measured using a $100\text{ cm}^3$ measuring cylinder ($\pm 0.5\text{ cm}^3$) & Keeps the depth of solution and UV path length the same at the start of every run \\
-        UV-A wavelength ($365\text{ nm}$) & Fixed lamp specification & Keeps the energy of light available for photocatalysis constant \\
-        Initial lamp-to-liquid distance ($15\text{ cm}$) & Lamp clamped at a fixed height above the beaker & Keeps light intensity reaching the solution surface the same \\
-        Stirring rate ($430\text{ RPM}$) & Set on the magnetic stirrer dial and kept unchanged & Keeps the mixing of $\text{TiO}_2$ and dye and exposure of the suspension to light constant \\
+        Initial solution volume ($100\text{ cm}^3$) & Measured using a $100\text{ cm}^3$ measuring cylinder ($\pm 0.5\text{ cm}^3$) & Keeps the depth of solution and UV path length the same \\
+        UV-A wavelength ($365\text{ nm}$) & Same lamp used throughout & Keeps the energy of light available for photocatalysis constant \\
+        Lamp-to-liquid distance ($15\text{ cm}$) & Lamp clamped at a fixed height above the beaker & Keeps light intensity the same \\
+        Stirring rate ($430\text{ RPM}$) & Set on the magnetic stirrer & Keeps the mixing of $\text{TiO}_2$ and dye constant \\
         Dark adsorption time ($30\text{ min}$) & Timed with a stopwatch ($\pm 0.1\text{ s}$) before switching on the UV lamp & Allows the dye to reach the same adsorption equilibrium with $\text{TiO}_2$ \\
         \bottomrule
     \end{tabular}
@@ -74,26 +74,26 @@ How does the pH of the reaction medium (2, 4, 6, 7, 8) affect the photocatalytic
 
 
 \section*{Background}
-\tio{} acts as a photocatalyst when exposed to UV light. Sufficiently energetic photons excite electrons across its band gap, creating electron--hole pairs. These charge carriers react with water and dissolved oxygen to form reactive oxygen species, such as hydroxyl radicals ($\mathrm{{}^{\bullet}OH}$). These radicals oxidise crystal violet and disrupt its conjugated ring system, causing the solution to lose colour. Here, falling absorbance measures decolourisation rather than complete mineralisation into $\mathrm{CO_2}$ and water.
+\tio{} acts as a photocatalyst under UV light. The light excites electrons and creates electron--hole pairs. These particles react with water and dissolved oxygen to form reactive species, including hydroxyl radicals ($\mathrm{{}^{\bullet}OH}$). The radicals oxidise crystal violet and break its conjugated ring system, so the solution loses colour. A decrease in absorbance shows decolourisation. However, it does not prove that the dye has been fully broken down into $\mathrm{CO_2}$ and water.
 
-The key photocatalytic steps are shown below, where $e^-_{\mathrm{cb}}$ is a conduction-band electron and $h^+_{\mathrm{vb}}$ is a valence-band hole:
+The key photocatalytic steps are shown. $e^-_{\mathrm{cb}}$ is a conduction-band electron and $h^+_{\mathrm{vb}}$ is a valence-band hole.
 \begin{align*}
 \mathrm{TiO_2(s)} + h\nu &\longrightarrow \mathrm{TiO_2(e^-_{cb}+h^+_{vb})(s)} \\
 \mathrm{H_2O(l)} + h^+_{vb} &\longrightarrow \mathrm{{}^{\bullet}OH(aq)} + \mathrm{H^+(aq)} \\
 \mathrm{OH^-(aq)} + h^+_{vb} &\longrightarrow \mathrm{{}^{\bullet}OH(aq)} \\
 \mathrm{O_2(aq)} + e^-_{cb} &\longrightarrow \mathrm{O_2^{\bullet-}(aq)}.
 \end{align*}
-These reactive species break the dye down into colourless intermediates. Identifying those exact intermediate products lies outside the scope of this investigation.
+The reactive species break the dye down into colourless intermediates. Identifying those exact intermediate products is out of the scope of this investigation.
 
-The surface charge of \tio{} varies with solution pH. Its point of zero charge lies around pH 5--6.5, depending on the specific catalyst sample (Mahmoud et al., 2021). Below this range, the \tio{} surface carries a net positive charge; above it, the surface becomes negatively charged. Because crystal violet remains cationic ($\mathrm{CV^+}$) across this pH range, a more negative surface at higher pH attracts more dye molecules through electrostatic adsorption. Stronger adsorption keeps the dye closer to the catalyst surface, speeding up radical attack.
+The surface charge of \tio{} depends on pH. Its point of zero charge is around pH 6.8 in one reported study (Khezrianjoo et al., 2019). The value can vary with the catalyst sample. Below pH 6.8, the surface is positively charged. Above this value, it is negatively charged. Crystal violet remains positively charged ($\mathrm{CV^+}$) over the range. So, at higher pH, the negative \tio{} surface may attract more dye by electrostatic forces. This can bring more dye close to the catalyst, where radicals can react with it.
 
-In strongly alkaline solutions, crystal violet also reacts directly with hydroxide ions to form a colourless carbinol base:
+In strongly alkaline solutions, crystal violet also reacts directly with hydroxide ions to form a colourless carbinol base.
 \[\mathrm{CV^+(aq)+OH^-(aq)\longrightarrow CVOH(aq)}.\]
-This alkaline fading requires neither UV light nor \tio{}. In preliminary trials, the apparent degradation rate at pH 10 was roughly double that at pH 8. Direct hydroxide attack likely contributed to this spike, making pH 10 a confounding condition. Although a $\mathrm{p}K_a$ value does not mark an abrupt cutoff where fading suddenly starts, replacing pH 10 with pH 7 avoided this interference while adding resolution near the point of zero charge.
+This alkaline fading requires neither UV light nor \tio{} (Flinn Scientific, 2013). In preliminary trials, the apparent degradation rate at pH 10 was roughly double that at pH 8. Direct hydroxide attack may have contributed to this spike. This makes pH 10 a confounding condition. Therefore, I repaced pH 10 with pH 7 to avoid this interference and add one more data point close to the point of zero charge.
 
-Assuming absorbance is directly proportional to dye concentration, the degradation follows pseudo-first-order kinetics:
+If absorbance is proportional to dye concentration, the reaction can be described using pseudo-first-order kinetics.
 \[\ln\left(\frac{A_0}{A_t}\right) = kt,\]
-where $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the absorbance at irradiation time $t$, and $k$ is the apparent rate constant. Plotting $\ln(A_0/A_t)$ against time yields a straight line with gradient $k$. All linear regressions in this study use an unforced (free) intercept rather than forcing the line through the origin.
+Here $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the absorbance at irradiation time $t$, and $k$ is the apparent rate constant. Plotting $\ln(A_0/A_t)$ against time gives a straight line with gradient $k$. All linear regressions in this investigation use a free intercept rather than forcing the line through the origin.
 
 
 \begin{figure}[H]
@@ -110,23 +110,23 @@ where $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the ab
     \caption{Hazards, risks, and control measures}
     \label{tab:hazards_risks}
     \renewcommand{\arraystretch}{1.3}
-    \begin{tabular}{p{0.20\linewidth} p{0.20\linewidth} p{0.22\linewidth} p{0.28\linewidth}}
+    \begin{tabular}{|p{0.20\linewidth}|p{0.20\linewidth}|p{0.22\linewidth}|p{0.28\linewidth}|}
         \hline
-        Substance / Equipment & \ Hazard & \ Risk & \ Control measure \\
+        \textbf{Substance / Equipment} & \textbf{Hazard} & \textbf{Risk} & \textbf{Control measure} \\
         \hline
         Crystal violet & Skin and eye irritant; stains skin and clothing & Irritation on contact & Gloves and lab glasses worn at all times when handling \\
         \hline
         Titanium dioxide powder & Fine particulate & May be inhaled while weighing & Mask worn during weighing; powder handled in a contained area \\
         \hline
-        Dilute hydrochloric acid & Skin irritant & Irritation on contact & Gloves worn; added dropwise  \\
+        Dilute hydrochloric acid & Skin irritant & Irritation on contact & Gloves worn; added dropwise \\
         \hline
-        UVA lamp ($365\text{ nm}$) & UV radiation & Eye and skin damage from direct or reflected exposure & Lamp never viewed directly \\
+        Dilute sodium hydroxide & Skin and eye irritant & Irritation on contact & Gloves and lab glasses worn; added dropwise \\
+        \hline
+        UVA lamp ($365\text{ nm}$) & UV radiation & Eye and skin damage from direct or reflected exposure & Lamp never viewed directly, and goggles worn \\
         \hline
         Glassware (beakers, cuvettes, centrifuge tubes) & Sharp edges if broken & Cuts & Glassware checked for cracks or chips before use \\
         \hline
         Centrifuge & Moving parts & Mechanical injury; equipment damage if unbalanced & Tubes balanced by mass before each run; lid closed and centrifuge run only when properly secured \\
-        \hline
-        Magnetic stirrer & Heat; electrical & Burns; electric shock & Checked for damage before use; not touched during operation \\
         \hline
     \end{tabular}
 \end{table}
@@ -136,15 +136,15 @@ where $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the ab
     \caption{Waste disposal}
     \label{tab:waste_disposal}
     \renewcommand{\arraystretch}{1.3}
-    \begin{tabular}{p{0.32\linewidth} p{0.60\linewidth}}
+    \begin{tabular}{|p{0.32\linewidth}|p{0.60\linewidth}|}
         \hline
-        \ Waste & \ Disposal method \\
+        \textbf{Waste} & \textbf{Disposal method} \\
         \hline
-        Crystal violet solution and $\text{TiO}_2$ suspension & Collected and disposed of as chemical waste \\
+        Crystal violet solution and $\text{TiO}_2$ suspension & Collected and disposed as chemical waste \\
         \hline
-        Dilute $\text{HCl}$ (unused/excess) & Disposed of as chemical waste per school procedure \\
+        Dilute $\text{HCl}$ (unused/excess) & Disposed as chemical waste per school procedure \\
         \hline
-        Broken glassware & Disposed of in a glass waste container \\
+        Broken glassware & Disposed in a glass waste container \\
         \hline
     \end{tabular}
 \end{table}
@@ -154,9 +154,9 @@ where $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the ab
     \caption{Ethical and procedural considerations}
     \label{tab:ethical_procedural}
     \renewcommand{\arraystretch}{1.3}
-    \begin{tabular}{p{0.32\linewidth} p{0.60\linewidth}}
+    \begin{tabular}{|p{0.32\linewidth}|p{0.60\linewidth}|}
         \hline
-        \ Consideration & How it was addressed \\
+        \textbf{Consideration} & \textbf{How it was addressed} \\
         \hline
         Use of hazardous chemicals & HAZCARDs for crystal violet, $\text{TiO}_2$, and $\text{HCl}$ were checked before starting \\
         \hline
@@ -167,21 +167,30 @@ where $A_0$ is the absorbance immediately after dark adsorption, $A_t$ is the ab
     \end{tabular}
 \end{table}
 
-\section*{Hypothesis}
-It was hypothesised that increasing the pH of the solution from 2 to 8 would increase the rate constant ($k$).
 
-This was based on the reasoning in the Background: crystal violet remains positively charged across this entire pH range (its $\text{p}K_a$ is $9.4$), while $\text{TiO}_2$'s surface charge changes with pH, from positive below its point of zero charge (reported around pH $5\text{--}6.5$) to negative above it. Since the dye is cationic, a more negatively charged $\text{TiO}_2$ surface at higher pH should attract more dye to the catalyst surface through electrostatic adsorption, and since the oxidation reaction happens where the dye is in contact with the catalyst, more adsorption should mean faster degradation. On this basis, $k$ was expected to be lowest at pH 2, furthest below the point of zero charge, and to increase progressively as pH rose toward and past this point.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\linewidth]{hazards.png}
+    \caption{Hazard identification of four chemicals: (A) Crystal violet, (B) dilute HCl, (C) dilute NaOH, and (D) \tio{}.}
+    \label{fig:hazard_identification}
+\end{figure}
+
+
+\section*{Hypothesis}
+I hypothesized that the rate constant ($k$) will increase as pH rose from 2 to 8.
+
+This is because crystal violet remains positively charged across this entire pH range (its $\text{p}K_a$ is $9.4$). However, $\text{TiO}_2$'s surface charge changes with pH from positive below its point of zero charge (reported around pH $6.8$) to negative above it (reported pKa ≈ 9.4; ChemicalBook, n.d.). Because the dye is cationic, a more negatively charged $\text{TiO}_2$ surface at higher pH should attract more dye to the catalyst surface through electrostatic adsorption. Since the oxidation reaction happens where the dye is in contact with the catalyst, more adsorption should mean faster degradation. $k$ was expected to be lowest at pH 2, furthest below the point of zero charge, and to increase progressively as pH rose toward and past this point.
 
 \section*{Changes from the Preliminary Investigation}
-A preliminary trial used pH 2, 4, 6, 8 and 10. Its results and practical limitations were considered before the main investigation was carried out at pH 2, 4, 6, 7 and 8, with three independent repeats at each pH. The pH 10 result was preliminary only and is not included in the main results, calculations or graphs.
+The preliminary trial tested pH 2, 4, 6, 8 and 10. I used its results to plan the main investigation. The main trials tested pH 2, 4, 6, 7 and 8, with three repeats at each pH. The pH 10 result was preliminary only and is not included in the main results, calculations or graphs.
 
 \begin{longtable}{|p{.18\linewidth}|p{.18\linewidth}|p{.20\linewidth}|p{.34\linewidth}|}
 \caption{Changes between the preliminary and main investigations}\\
 \toprule Change & Preliminary trial & Main investigation & Reason for change \\ \midrule\endfirsthead
 \toprule Change & Preliminary trial & Main investigation & Reason for change \\ \midrule\endhead
 pH values & 2, 4, 6, 8 and 10 & 2, 4, 6, 7 and 8 & The pH 10 rate was roughly twice the pH 8 rate. Hydroxide-driven fading could contribute, although a control would be needed to test this. pH 7 was added between 6 and 8 to provide more detail near the expected change in \tio{} surface charge. \\ \midrule
-pH adjustment & Dropwise to meter reading, volume recorded & Fixed volumes from Table 6, final pH verified by meter & Using fixed, pre-calculated volumes of known concentration prevents overshooting the target pH and improves consistency across repeat trials. \\ \midrule
-Monitoring pH & Measured once before the dark stage & Measured when prepared and throughout the UV irradiation & Constant monitoring helps detect a change in pH rather than assuming it stayed constant throughout. \\ \midrule
+pH adjustment & Dropwise to meter reading, volume recorded & Fixed volumes from Table 6, final pH verified by meter & Using fixed, pre-calculated volumes of known concentration prevents overshooting the target pH. It also creates consistency across repeat trials. \\ \midrule
+Monitoring pH & Measured once before the dark stage & Measured when prepared and throughout the UV irradiation & Constant monitoring helps detect a change in pH. \\ \midrule
 Temperature & Not recorded & Recorded at the start and end of the dark stage and the UV stage & The lamp could warm the solution. Recording temperature helps identify changes that might affect the reaction rate. \\
 \bottomrule
 \end{longtable}
@@ -198,7 +207,7 @@ Temperature & Not recorded & Recorded at the start and end of the dark stage and
 
 \textbf{Apparatus and Instrumentation}
 \begin{itemize}
-    \item UV-Vis spectrophotometer ($\pm 0.001\text{ AU}$)
+    \item UV-Vis spectrophotometer ($\pm 0.001\text{ AU}$+) + cuvette
     \item Analytical balance ($\pm 0.001\text{ g}$)
     \item Digital pH meter ($\pm 0.1\text{ pH units}$)
     \item Thermometer ($\pm 0.5\,^{\circ}\mathrm{C}$) and stopwatch ($\pm 0.1\text{ s}$)
@@ -212,11 +221,11 @@ Temperature & Not recorded & Recorded at the start and end of the dark stage and
 
 
 \section*{Method}
-0.0408 g of crystal violet was dissolved in distilled water and made up to 100 \cmc{} to prepare approximately $1.0\times10^{-3}\,\mathrm{mol\,dm^{-3}}$ stock. For each pH, $1.00\text{ cm}^3$ of crystal violet stock solution ($1.0 \times 10^{-3}\text{ mol dm}^{-3}$) was transferred into a $250\text{ cm}^3$ beaker. About $90\text{ cm}^3$ of distilled water was added and the solution was stirred. The volume of dilute $\text{HCl}$ or $\text{NaOH}$ listed in Table 6 for the target pH (2, 4, 6, or 8) was then added. These volumes had been found in the preliminary trial, where acid or base was added dropwise until the pH meter read the target value and the volume used was recorded. No acid or base was added for pH 7. The solution was transferred to a $100\text{ cm}^3$ measuring cylinder, made up to $100\text{ cm}^3$ with distilled water, and returned to the beaker and mixed thoroughly. The final pH was checked with a calibrated pH meter and was within $\pm 0.1$ of the target in every run. This gave a final crystal violet concentration of $1.0 \times 10^{-5}\text{ mol dm}^{-3}$.
+0.0408 g of crystal violet was dissolved in distilled water and made up to 100 \cmc{} to prepare approximately $1.0\times10^{-3}\,\mathrm{mol\,dm^{-3}}$ stock. For each pH, $1.00\text{ cm}^3$ of crystal violet stock solution ($1.0 \times 10^{-3}\text{ mol dm}^{-3}$) was measured with a $10\text{ cm}^3$ measuring cylinder and glass dropper and transferred into a $250\text{ cm}^3$ beaker. The volume of dilute $\text{HCl}$ or $\text{NaOH}$ listed in Table 6 for the target pH (2, 4, 6, 7 or 8) was added with the same cylinder and dropper. These volumes were found in the preliminary trial. During the preliminary, acid or base was added dropwise until the pH meter read the target value and the volume was recorded. No acid or base was added for pH 7. Distilled water was then added with the $10\text{ cm}^3$ measuring cylinder in ten readings (nine full $10\text{ cm}^3$ portions and one part portion) until the total volume of stock, acid or base, and water was $100\text{ cm}^3$. The solution was stirred to mix it thoroughly. The final pH was checked with a calibrated pH meter and was within $\pm 0.1$ of the target in every run. This gave a final crystal violet concentration of $1.0 \times 10^{-5}\text{ mol dm}^{-3}$. Since the final pH was verified by the meter, using a $10\text{ cm}^3$ measuring cylinder doesn't affect the pH.
 
 0.20 g \tio{} and a stir bar were added to the 100 \cmc{} solution and stirred for 3 min at 430 RPM. It was wrapped in aluminium foil and kept in the dark for 30 min. Temperature was recorded at the start and end of the dark stage and of the UV stage. After dark adsorption, a sample was centrifuged at 3500 RPM for 17 min, balanced against a tube of water. Its absorbance was measured at 589.3 nm to obtain $A_0$.
 
-The beaker was placed in the UV chamber (Figure 2), initially 15 cm below the 365 nm UVA lamp. The stirrer and stopwatch were started together. Since the pH solution was not buffered, a pH meter was placed in the beaker throughout to monitor pH changes. No measurable change in pH was observed  as the readings remained within the instrument's stated uncertainty of ±0.1 pH units. Every 5 min for 30 min, a 3 \cmc{} sample was centrifuged for 17 min at 3500 RPM, and the supernatant's absorbance was measured at 589.3 nm (Figure 3). The procedure was repeated three times at each of the five main pH values, giving 15 runs.
+The beaker was placed in the UV chamber (Figure 3) 15 cm below the 365 nm UVA lamp. The stirrer and stopwatch were started together. Since the pH solution was not buffered, a pH meter was placed in the beaker throughout to monitor pH changes. No measurable change in pH was observed  as the readings remained within the instrument's stated uncertainty of ±0.1 pH units. Every 5 min for 30 min, a 3 \cmc{} sample was centrifuged for 17 min at 3500 RPM, and the supernatant's absorbance was measured at 589.3 nm (Figure 4). The procedure was repeated three times at each of the five main pH values, giving 15 runs.
 
 
 \begin{figure}[H]\centering\includegraphics[width=.82\linewidth]{figure1.png}\caption{Experimental setup for photocatalytic degradation of crystal violet using \tio{} under UVA irradiation.}\end{figure}
@@ -296,7 +305,7 @@ C_1 = \frac{10^{-6} \times 100}{0.50}
 
 
 \section*{Justification for Method}
-pH 2--8 covers conditions below and above the expected point of zero charge. The addition of pH 7 gives another point between pH 6 and 8. Three runs at each pH give an estimate of repeatability. Sampling every 5 min gives seven readings per run, including the initial reading. Preliminary trials were done to find the time required for the dark adsorption. Absorbance decreased initially and then approached a constant value of 0.521 AU. Thus, a 30-minute dark adsorption period was selected as shown in Table 7. A preliminary UV-Vis spectrum gave a maximum at 589.3 nm, which was used for all readings. A control experiment without TiO₂ was done at each pH under UV-A irradiation (Table 8). The negligible change in absorbance indicated that direct photolysis was minimal under the experimental conditions.
+pH 2--8 covers conditions below and above the expected point of zero charge. The addition of pH 7 gives another point between pH 6 and 8. Three runs at each pH give repeatability. Sampling every 5 min gives seven readings per run including the initial baseline reading. Preliminary trials were done to find the time required for the dark adsorption. Absorbance decreased initially and then approached a constant value of 0.521 AU. Thus, a 30-minute dark adsorption period was selected as shown in Table 7. A preliminary UV-Vis spectrum gave a maximum at 589.3 nm, which was used for all readings. A control experiment without TiO₂ was done at each pH under UV-A irradiation (Table 8). The negligible change in absorbance showed that direct photolysis was minimal under the experimental conditions.
 
 \begin{table}[H]
     \centering
@@ -344,10 +353,10 @@ pH 2--8 covers conditions below and above the expected point of zero charge. The
 \subsection*{Qualitative Data}
 
 \begin{itemize}
-    \item The crystal violet solution was clear, deep violet-purple before UV exposure, and there was no visible turbidity after the baseline sample was centrifuged.
-    \item Once $\text{TiO}_2$ powder was added, the mixture turned an opaque, lilac-grey, with the white $\text{TiO}_2$ powder visibly suspended throughout the purple solution during stirring.
-    \item As UV irradiation progressed, the suspension visibly lightened in colour over time, becoming noticeably paler by around $15\text{--}20\text{ minutes}$ into each run.
-    \item This lightening was visibly faster at higher pH (7 and 8) than at pH 2.
+    \item The crystal violet solution was clear and dark violet before UV exposure. There was no visible turbidity after the baseline sample was centrifuged.
+    \item Once $\text{TiO}_2$ powder was added, the mixture turned opaque and greyish. The white $\text{TiO}_2$ powder was suspended throughout the purple solution during stirring.
+    \item As UV irradiation progressed, the suspension lightened in colour over time. It became paler by $15\text{--}20\text{ minutes}$ into each run.
+    \item This colour change was faster at higher pH (7 and 8) than at pH 2.
     \item After centrifuging, the $\text{TiO}_2$ formed a white pellet at the bottom of each tube, with a clear supernatant above it.
 \end{itemize}
 
@@ -427,13 +436,13 @@ Time (min) & Trial 1 & Trial 2 & Trial 3 & Mean \\
 \bottomrule\end{tabular}
 \end{table}
 
-No anomalous points were excluded.
+I did not exclude any data points as anamalous.
 
 \subsection*{Instrument Uncertainties}
 \begin{center}\begin{tabular}{p{.35\linewidth}p{.40\linewidth}p{.16\linewidth}}\toprule
 Instrument & Use & Stated uncertainty \\ \midrule
 Analytical balance & Crystal violet and \tio{} masses & $\pm0.001$ g \\
-100 \cmc{} cylinder & Stock and buffer preparation & $\pm0.5$ \cmc \\
+100 \cmc{} cylinder & Stock preparation & $\pm0.5$ \cmc \\
 10 \cmc{} cylinder and dropper & Stock transfer and samples & $\pm0.1$ \cmc \\
 pH meter & Measure pH & $\pm0.1$ pH units \\
 UV-Vis spectrophotometer & Absorbance & $\pm0.001$ AU \\
@@ -488,7 +497,7 @@ Thermometer & Temperature & $\pm0.5\,^{\circ}\mathrm{C}$ \\
 
 \subsection*{Uncertainty Calculations (pH 4)}
 
-Three different statistical measures were considered. Standard deviation (SD) describes the spread of the rate constants obtained from the three trials at each pH. This shows the repeatability of the experiment. Standard error of the mean (SEM) is calculated by dividing the SD by the square root of the number of trials. This estimates the precision of the mean rate constant. Regression standard error is the uncertainty in the gradient of the linear regression of $\ln(A_0/A_t)$ against irradiation time. Instrumental uncertainty was also considered separately. For the comparison of rate constants across the pH values, the mean rate constant is reported with $\pm 1$ sample SD ($n = 3$). This helps compare the results obtained from repeats.
+Standard deviation (SD) describes the spread of the rate constants obtained from the three trials at each pH. This shows the repeatability of the experiment. Instrumental uncertainty was also calculated separately. For the comparison of rate constants across the pH values, the mean rate constant is reported with $\pm 1$ sample SD ($n = 3$). 
 
 % Disable \textbf temporarily
 \let\oldtextbf\textbf
@@ -498,115 +507,42 @@ Three different statistical measures were considered. Standard deviation (SD) de
 
 \begin{table}[H]
     \centering
-    \caption{Sample calculations for mean and standard deviation between trials (pH 4)}
+    \caption{Standard deviation between trials (pH 4). Means are taken from Table~\ref{tab:sample_calcs}.}
     \label{tab:sd_calculations}
     \renewcommand{\arraystretch}{1.4}
     \begin{tabular}{>{\raggedright\arraybackslash}p{0.28\linewidth} >{\centering\arraybackslash}p{0.66\linewidth}}
         \toprule
         Steps & Calculation \\
         \midrule
-        \textbf{1. Mean initial absorbance} & 
+        \textbf{1. SD of initial absorbance} &
         $\begin{aligned}[t]
-        \bar{A}_0 &= \frac{\sum A_i}{n} = \frac{0.541+0.523+0.532}{3} \\
-        &= \frac{1.596}{3} = \boxed{0.532\text{ AU}}
-        \end{aligned}$ \\
-        \midrule
-        \textbf{2. SD of initial absorbance} & 
-        $\begin{aligned}[t]
+        \bar{A}_0 &= 0.532\text{ AU (Table 14, step 3)} \\
         SD &= \sqrt{\frac{\sum(A_i-\bar{A})^2}{n-1}} \\
         &= \sqrt{\frac{(0.541-0.532)^2+(0.523-0.532)^2+(0.532-0.532)^2}{3-1}} \\
         &= \sqrt{\frac{0.000081+0.000081+0}{2}} = \sqrt{0.000081} = \boxed{0.00900\text{ AU}}
         \end{aligned}$ \\
         \midrule
-        \textbf{3. Mean final absorbance} & 
-        $\begin{aligned}[t]
-        \bar{A}_{30} &= \frac{0.330+0.311+0.325}{3} \\
-        &= \frac{0.966}{3} = \boxed{0.322\text{ AU}}
-        \end{aligned}$ \\
+        \textbf{2. SD of final absorbance} &
+        $SD(A_{30}) = 0.00985\text{ AU}$ (calculated in Table~\ref{tab:sample_calcs}, step 2) \\
         \midrule
-        \textbf{4. SD of final absorbance} & 
+        \textbf{3. SD of rate constant} &
         $\begin{aligned}[t]
-        SD &= \sqrt{\frac{(0.330-0.322)^2+(0.311-0.322)^2+(0.325-0.322)^2}{3-1}} \\
-        &= \sqrt{\frac{0.000064+0.000121+0.000009}{2}} = \sqrt{0.000097} = \boxed{0.00985\text{ AU}}
-        \end{aligned}$ \\
-        \midrule
-        \textbf{5. Mean rate constant} & 
-        $\begin{aligned}[t]
-        \bar{k} &= \frac{k_1+k_2+k_3}{3} = \frac{0.01664675+0.01670852+0.01635542}{3} \\
-        &= \frac{0.04971069}{3} = \boxed{0.01657023\text{ min}^{-1}}
-        \end{aligned}$ \\
-        \midrule
-        \textbf{6. SD of rate constant} & 
-        $\begin{aligned}[t]
+        \bar{k} &= 0.01657023\text{ min}^{-1}\text{ (Table~\ref{tab:sample_calcs}, step 6)} \\
         SD_k &= \sqrt{\frac{\sum(k_i-\bar{k})^2}{n-1}} \\
         &= \sqrt{\frac{0.00000000586+0.00000001912+0.00000004615}{2}} \\
         &= \sqrt{0.000000035565} = \boxed{0.0001886\text{ min}^{-1}}
         \end{aligned}$ \\
         \midrule
-        \textbf{7. Final value} & 
-        $\boxed{k=(0.01657\pm0.00019)\text{ min}^{-1}}$ \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
-\subsection*{2. Standard Error of the Mean}
-
-\begin{table}[H]
-    \centering
-    \caption{Sample calculations for standard error of the mean (pH 4)}
-    \label{tab:sem_calculations}
-    \renewcommand{\arraystretch}{1.4}
-    \begin{tabular}{>{\raggedright\arraybackslash}p{0.28\linewidth} >{\centering\arraybackslash}p{0.66\linewidth}}
-        \toprule
-        Steps & Calculation \\
-        \midrule
-        \textbf{1. Formula} & $SEM = \dfrac{SD}{\sqrt{n}}$ \\
-        \midrule
-        \textbf{2. Initial absorbance} & 
-        $SEM_{A_0} = \dfrac{0.00900}{\sqrt{3}} = \dfrac{0.00900}{1.732} = \boxed{0.005196\text{ AU}}$ \\
-        \midrule
-        \textbf{3. Final absorbance} & 
-        $SEM_{A_{30}} = \dfrac{0.00985}{\sqrt{3}} = \dfrac{0.00985}{1.732} = \boxed{0.005686\text{ AU}}$ \\
-        \midrule
-        \textbf{4. Rate constant} & 
-        $SEM_k = \dfrac{0.0001886}{\sqrt{3}} = \dfrac{0.0001886}{1.732} = \boxed{0.0001089\text{ min}^{-1}}$ \\
-        \midrule
-        \textbf{5. Final value} & 
-        $\boxed{k=(0.01657\pm0.00011)\text{ min}^{-1}}$ \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
-\subsection*{3. Regression Uncertainty}
-
-\begin{table}[H]
-    \centering
-    \caption{Regression standard error calculation (pH 4)}
-    \label{tab:regression_uncertainty}
-    \renewcommand{\arraystretch}{1.4}
-    \begin{tabular}{>{\raggedright\arraybackslash}p{0.28\linewidth} >{\centering\arraybackslash}p{0.66\linewidth}}
-        \toprule
-        Steps & Calculation \\
-        \midrule
-        \textbf{1. Kinetic equation} & $\ln\left(\dfrac{A_0}{A_t}\right) = kt \quad \Longrightarrow \quad y = kt$ \\
-        \midrule
-        \textbf{2. Gradient} & 
+        \textbf{4. Final values} &
         $\begin{aligned}[t]
-        k &= \frac{\Delta y}{\Delta t} \\
-        k &= \text{gradient of the graph of }\ln(A_0/A_t)\text{ against }t
+        A_0 &= (0.532\pm0.009)\text{ AU} \\
+        A_{30} &= (0.322\pm0.010)\text{ AU} \\
+        k &= \boxed{(0.01657\pm0.00019)\text{ min}^{-1}}
         \end{aligned}$ \\
-        \midrule
-        \textbf{3. Regression standard error} & 
-        $\begin{aligned}[t]
-        SE_k &= \frac{s}{\sqrt{\sum(t_i-\bar{t})^2}}, \quad \text{where } s = \sqrt{\frac{\sum(y_i-\hat{y}_i)^2}{n-2}}
-        \end{aligned}$ \\
-        \midrule
-        \textbf{4. pH 4 result} & $SE_k = \boxed{0.000886\text{ min}^{-1}}$ \\
         \bottomrule
     \end{tabular}
 \end{table}
-
-\subsection*{4. Instrumental Uncertainty Calculations}
+\subsection*{2. Instrumental Uncertainty Calculations}
 
 \renewcommand{\arraystretch}{1.4}
 \begin{longtable}{>{\raggedright\arraybackslash}p{0.28\linewidth} >{\centering\arraybackslash}p{0.66\linewidth}}
@@ -630,92 +566,83 @@ Three different statistical measures were considered. Standard deviation (SD) de
     \bottomrule
     \endlastfoot
 
-    \textbf{1. Spectrophotometer uncertainty} & 
-    $u(A) = \dfrac{0.001}{\sqrt{3}} = \dfrac{0.001}{1.732} = \boxed{0.000577\text{ AU}}$ \\
-    \midrule
-    \textbf{2. Combined initial absorbance uncertainty} & 
-    $\begin{aligned}[t]
-    u(A_0) &= \sqrt{SEM_{A_0}^{\,2} + u(A)^2} = \sqrt{(0.005196)^2 + (0.000577)^2} \\
-    &= \sqrt{0.00002700 + 0.000000333} = \boxed{0.00523\text{ AU}}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{3. Combined final absorbance uncertainty} & 
-    $\begin{aligned}[t]
-    u(A_{30}) &= \sqrt{SEM_{A_{30}}^{\,2} + u(A)^2} = \sqrt{(0.005686)^2 + (0.000577)^2} \\
-    &= \sqrt{0.00003233 + 0.000000333} = \boxed{0.00572\text{ AU}}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{4. Initial and final absorbance} & 
-    $\begin{aligned}[t]
-    \boxed{A_0 = 0.532 \pm 0.00523\text{ AU}} \\
-    \boxed{A_{30} = 0.322 \pm 0.00572\text{ AU}}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{5. Standard uncertainty per volume reading} & 
-    $u(V) = \dfrac{0.1}{\sqrt{3}} = \boxed{0.0577\text{ cm}^3}$ \\
-    \midrule
-    \textbf{6. Stock volume uncertainty} & 
-    $u(V_{\text{stock}}) = 0.0577\text{ cm}^3$ \\
-    \midrule
-    \textbf{7. Water volume uncertainty} & 
-    $\begin{aligned}[t]
-    u(V_{\text{water}}) &= \sqrt{10(0.0577)^2} = \sqrt{10(0.003329)} = \boxed{0.1826\text{ cm}^3}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{8. Dilution factor} & 
-    $D = \dfrac{V_{\text{stock}}}{V_{\text{total}}} = \dfrac{1.00}{1.00+99.0} = \boxed{0.01000}$ \\
-    \midrule
-    \textbf{9. Dilution factor uncertainty} & 
-    $\begin{aligned}[t]
-    u(D) &= \sqrt{\left(\frac{V_{\text{water}}}{V_{\text{total}}^2}u(V_{\text{stock}})\right)^2 + \left(\frac{V_{\text{stock}}}{V_{\text{total}}^2}u(V_{\text{water}})\right)^2} \\
-    &= \sqrt{\left(\frac{99}{100^2}\times 0.0577\right)^2 + \left(\frac{1}{100^2}\times 0.1826\right)^2} \\
-    &= \sqrt{(0.00057123)^2 + (0.00001826)^2} \\
-    &= \sqrt{0.0000003263 + 0.000000000334} = \boxed{0.000572}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{10. Relative dilution uncertainty} & 
-    $\dfrac{u(D)}{D} \times 100 = \dfrac{0.000572}{0.01000} \times 100 = \boxed{5.72\%}$ \\
-    \midrule
-    \textbf{11. Percentage decolourisation} & 
-    $\begin{aligned}[t]
-    P &= \frac{A_0 - A_{30}}{A_0} \times 100 = \frac{0.532 - 0.322}{0.532} \times 100 \\
-    &= \frac{0.210}{0.532} \times 100 = \boxed{39.47\% \approx 39.5\%}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{12. Uncertainty in percentage decolourisation} & 
-    $\begin{aligned}[t]
-    u(P) &= 100\sqrt{\left(\frac{A_{30}\,u(A_0)}{A_0^2}\right)^2 + \left(\frac{u(A_{30})}{A_0}\right)^2} \\
-    &= 100\sqrt{\left(\frac{0.322 \times 0.00523}{0.532^2}\right)^2 + \left(\frac{0.00572}{0.532}\right)^2} \\
-    &= 100\sqrt{(0.00595)^2 + (0.01075)^2} \\
-    &= 100\sqrt{0.0000354 + 0.0001156} = 100\sqrt{0.0001510} \\
-    &= \boxed{1.23\text{ percentage points}}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{13. Final percentage} & 
-    $\boxed{P = (39.5 \pm 1.2)\%}$ \\
-    \midrule
-    \textbf{14. Logarithmic transformation} & 
-    $\begin{aligned}[t]
-    y &= \ln\left(\frac{A_0}{A_{30}}\right) = \ln\left(\frac{0.532}{0.322}\right) = \ln(1.65217) = \boxed{0.5021}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{15. Uncertainty in logarithmic value} & 
-    $\begin{aligned}[t]
-    u(y) &= \sqrt{\left(\frac{u(A_0)}{A_0}\right)^2 + \left(\frac{u(A_{30})}{A_{30}}\right)^2} \\
-    &= \sqrt{\left(\frac{0.00523}{0.532}\right)^2 + \left(\frac{0.00572}{0.322}\right)^2} \\
-    &= \sqrt{0.0000966 + 0.0003154} = \sqrt{0.0004120} = \boxed{0.0203}
-    \end{aligned}$ \\
-    \midrule
-    \textbf{16. Final logarithmic value} & 
-    $\boxed{y = 0.5021 \pm 0.0203}$ \\
-    \midrule
-    \textbf{17. Stopwatch uncertainty} & 
-    $\begin{aligned}[t]
-    u(t) &= \frac{0.1}{60} = \boxed{0.00167\text{ min}} \\
-    \text{Relative uncertainty} &= \frac{0.00167}{30} \times 100 = \boxed{0.00556\%}
-    \end{aligned}$ \\
+\textbf{1. Instrument uncertainty (absorbance)} &
+Stated uncertainty is $\pm0.001$ AU. Instrument uncertainties are converted to standard uncertainties using $u = a/\sqrt{3}$.
+$u(A) = \dfrac{0.001}{\sqrt{3}} = \boxed{0.000577\text{ AU}}$ \\
+\midrule
+\textbf{2. Compare with the spread between trials} &
+$\begin{aligned}[t]
+SD(A_0) &= 0.00900\text{ AU}, \quad SD(A_{30}) = 0.00985\text{ AU} \text{ (Table 15)} \\
+\sqrt{0.00900^2 + 0.000577^2} &= 0.00902\text{ AU} \\
+\sqrt{0.00985^2 + 0.000577^2} &= 0.00987\text{ AU}
+\end{aligned}$ \\
+ & Adding the instrument term changes the SD by less than 0.3\%. The spread between trials dominates, so the instrument term is not added. \\
+\midrule
+\textbf{3. Initial and final absorbance} &
+$\begin{aligned}[t]
+\boxed{A_0 = 0.532 \pm 0.009\text{ AU}} \\
+\boxed{A_{30} = 0.322 \pm 0.010\text{ AU}}
+\end{aligned}$ (mean $\pm$ sample SD, $n=3$) \\
+\midrule
+\textbf{4. Standard uncertainty per volume reading} &
+$u(V) = \dfrac{0.1}{\sqrt{3}} = \boxed{0.0577\text{ cm}^3}$ \\
+\midrule
+\textbf{5. Stock volume uncertainty} &
+$u(V_{\text{stock}}) = 0.0577\text{ cm}^3$ \\
+\midrule
+\textbf{6. Water volume uncertainty} &
+$u(V_{\text{water}}) = \sqrt{10(0.0577)^2} = \sqrt{10(0.003329)} = \boxed{0.1826\text{ cm}^3}$ \\
+\midrule
+\textbf{7. Dilution factor} &
+$D = \dfrac{V_{\text{stock}}}{V_{\text{total}}} = \dfrac{1.00}{1.00+99.0} = \boxed{0.01000}$ \\
+\midrule
+\textbf{8. Dilution factor uncertainty} &
+$\begin{aligned}[t]
+u(D) &= \sqrt{\left(\frac{V_{\text{water}}}{V_{\text{total}}^2}u(V_{\text{stock}})\right)^2 + \left(\frac{V_{\text{stock}}}{V_{\text{total}}^2}u(V_{\text{water}})\right)^2} \\
+&= \sqrt{\left(\frac{99}{100^2}\times 0.0577\right)^2 + \left(\frac{1}{100^2}\times 0.1826\right)^2} \\
+&= \sqrt{(0.00057123)^2 + (0.00001826)^2} = \boxed{0.000572}
+\end{aligned}$ \\
+\midrule
+\textbf{9. Relative dilution uncertainty} &
+$\dfrac{u(D)}{D} \times 100 = \dfrac{0.000572}{0.01000} \times 100 = \boxed{5.72\%}$ \\
+\midrule
+\textbf{10. Effect of the dilution uncertainty} &
+A concentration error multiplies every absorbance in a run by the same factor (Beer--Lambert law). It therefore cancels in $\ln(A_0/A_t)$ and in $P$, so it is not propagated into $k$. It can only change the absolute $A_0$. The observed spread in $A_0$ is $0.009/0.532 = 1.7\%$, so 5.72\% is an upper estimate. \\
+\midrule
+\textbf{11. Percentage decolourisation per trial} &
+$\begin{aligned}[t]
+P_1 &= \frac{0.541-0.330}{0.541}\times100 = 39.00\% \\
+P_2 &= \frac{0.523-0.311}{0.523}\times100 = 40.54\% \\
+P_3 &= \frac{0.532-0.325}{0.532}\times100 = 38.91\% \\
+\bar{P} &= \frac{39.00+40.54+38.91}{3} = 39.48\% \approx 39.5\%
+\end{aligned}$ \\
+\midrule
+\textbf{12. Spread in percentage decolourisation} &
+$\begin{aligned}[t]
+SD &= \sqrt{\frac{(-0.48)^2+(1.05)^2+(-0.57)^2}{3-1}} = \sqrt{\frac{1.67}{2}} = 0.91 \\
+&\boxed{P = (39.5 \pm 0.9)\%}
+\end{aligned}$ \\
+\midrule
+\textbf{13. Logarithmic transformation per trial} &
+$\begin{aligned}[t]
+y_1 &= \ln\left(\frac{0.541}{0.330}\right) = 0.4943 \\
+y_2 &= \ln\left(\frac{0.523}{0.311}\right) = 0.5198 \\
+y_3 &= \ln\left(\frac{0.532}{0.325}\right) = 0.4928 \\
+\bar{y} &= 0.5023
+\end{aligned}$ \\
+\midrule
+\textbf{14. Spread in the logarithmic value} &
+$\begin{aligned}[t]
+SD &= \sqrt{\frac{(-0.0080)^2+(0.0175)^2+(-0.0095)^2}{2}} = 0.0152 \\
+&\boxed{y = 0.502 \pm 0.015}
+\end{aligned}$ \\
+\midrule
+\textbf{15. Stopwatch uncertainty} &
+$\begin{aligned}[t]
+u(t) &= \frac{0.1}{60} = \boxed{0.00167\text{ min}} \quad \text{(stated value, conservative)} \\
+\text{Relative uncertainty} &= \frac{0.00167}{30} \times 100 = \boxed{0.00556\%}
+\end{aligned}$ \\
 \end{longtable}
-
 % Restore \textbf back to normal for the rest of the document
 \let\textbf\oldtextbf
 
@@ -724,20 +651,25 @@ Three different statistical measures were considered. Standard deviation (SD) de
     \caption{Summary of uncertainty calculations for the pH 4 trial}
     \label{tab:uncertainty_summary}
     \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{>{\raggedright\arraybackslash}p{0.42\linewidth} >{\raggedright\arraybackslash}p{0.50\linewidth}}
+    \begin{tabular}{>{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}p{0.34\linewidth} >{\raggedright\arraybackslash}p{0.22\linewidth}}
         \toprule
-        Type of uncertainty & Final result \\
+        Quantity & Result (mean $\pm$ sample SD, $n=3$) & Used in conclusion? \\
         \midrule
-        1. Standard deviation between trials & $k = (0.01657 \pm 0.00019)\ \mathrm{min}^{-1}$ \\
+        1. Rate constant & $k = (0.01657 \pm 0.00019)\ \mathrm{min}^{-1}$ & Yes \\
         \midrule
-        2. Standard error of the mean (SEM) & $k = (0.01657 \pm 0.00011)\ \mathrm{min}^{-1}$ \\
+        2. Initial absorbance & $A_0 = 0.532 \pm 0.009\ \mathrm{AU}$ & Yes \\
         \midrule
-        3. Regression uncertainty & $SE_k = 0.000886\ \mathrm{min}^{-1}$ \\
+        3. Final absorbance & $A_{30} = 0.322 \pm 0.010\ \mathrm{AU}$ & Yes \\
         \midrule
-        4. Instrumental uncertainty & 
-        $A_0 = 0.532 \pm 0.00523\ \mathrm{AU}$ \newline
-        $A_{30} = 0.322 \pm 0.00572\ \mathrm{AU}$ \newline
-        $P = (39.5 \pm 1.2)\%$ \\
+        4. Percentage decolourisation & $P = (39.5 \pm 0.9)\%$ & Yes \\
+        \midrule
+        5. Logarithmic value & $y = \ln(A_0/A_{30}) = 0.502 \pm 0.015$ & Yes \\
+        \midrule
+        6. Spectrophotometer uncertainty & $u(A) = 0.000577\ \mathrm{AU}$ & No. It changes the SD by less than $0.3\%$. \\
+        \midrule
+        7. Dilution uncertainty & $5.72\%$ & No. It cancels in $\ln(A_0/A_t)$ and in $P$. \\
+        \midrule
+        8. Stopwatch uncertainty & $0.00556\%$ & No. It is negligible. \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -757,7 +689,7 @@ Time (min) & pH 2 & pH 4 & pH 6 & pH 7 & pH 8 \\ \midrule
 \begin{table}[H]\centering\caption{Rate constant, goodness of fit and 30-minute decolourisation} \begin{tabular}{cccc}\toprule
 pH & Mean $k\pm$ SD (min$^{-1}$) & $R^2$ & Mean $P\pm$ SD (\%) \\ \midrule
 2 & $0.00649\pm0.00021$ & 0.9884 & $17.6\pm0.4$ \\
-4 & $0.01657\pm0.00019$ & 0.9859 & $39.5\pm1.2$ \\
+4 & $0.01657\pm0.00019$ & 0.9859 & $39.5\pm0.9$ \\
 6 & $0.01845\pm0.00087$ & 0.9918 & $42.2\pm1.1$ \\
 7 & $0.02221\pm0.00037$ & 0.9734 & $46.8\pm0.8$ \\
 8 & $0.02507\pm0.00063$ & 0.9900 & $51.0\pm2.0$ \\
@@ -774,7 +706,14 @@ pH & Trial 1 & Trial 2 & Trial 3 & Mean & SD \\ \midrule
 \begin{figure}[H]\centering\includegraphics[width=.93\linewidth]{figure4.pdf}\caption{Mean within-run $\ln(A_0/A_t)$ against irradiation time. Error bars are $\pm1$ sample SD across the three transformed trial values.}\end{figure}
 \begin{figure}[H]\centering\includegraphics[width=.88\linewidth]{figure5.png}\caption{Mean trial rate constant against pH. Vertical bars are $\pm1$ sample SD of the three trial slopes; horizontal bars show the stated $\pm0.1$ pH meter uncertainty. The dashed line is a least squares line fit to the five mean $k$ values, $k=0.002867\,\mathrm{pH}+0.002276$ with $R^2=0.9437$.}\end{figure}
 
-A high $R^2$ for the first-order plot ($\ln(A_0/A_t)$ vs.\ $t$) shows good linearity, but does not by itself prove the reaction is first-order. To test this, the same data was also fitted to a zero-order model (absorbance, $A_t$, plotted directly against $t$, which should be linear if the reaction is zero-order) and a second-order model ($1/A_t$ plotted against $t$).
+The dashed line in Figure 7 is a trend line fitted on the points. It is not a model to compare with. It shows the average rise in $k$, about $0.0029\ \mathrm{min^{-1}}$ per pH unit from pH 2 to 8.
+$R^2 = 0.9437$ is high because $k$ rises at every step. It does not show that the relationship is linear.
+The pH 4 point lies $0.0028\ \mathrm{min^{-1}}$ above the line. This is about 15 times its SD (0.00019). The pH 2 point lies $0.0015\ \mathrm{min^{-1}}$ below it.
+The rise is steep from pH 2 to 4 ($0.0050\ \mathrm{min^{-1}}$ per pH unit). It is small from pH 4 to 6 ($0.0009$). It is steeper again from pH 6 to 8 ($0.0033$).
+Theory also does not predict a straight line. pH is a logarithmic scale, and surface charge usually changes in an S-shape around the point of zero charge.
+The line is therefore only a rough guide to the overall trend.
+
+A high $R^2$ value for the first-order plot ($\ln(A_0/A_t)$ against $t$) shows that the data are close to a straight line. It does not prove that the reaction is first-order. To test this, the same data was also fitted to a zero-order model (absorbance, $A_t$, plotted directly against $t$, which should be linear if the reaction is zero-order) and a second-order model ($1/A_t$ plotted against $t$).
 
 \begin{table}[H]
     \centering
@@ -794,36 +733,91 @@ A high $R^2$ for the first-order plot ($\ln(A_0/A_t)$ vs.\ $t$) shows good linea
     \end{tabular}
 \end{table}
 
-The zero-order model fits as well as, or slightly better than, the first order model at pH 4 and 6, while first order fits better than zero order at pH 2 and 8, and the two are very close at pH 7. This shows that the data collected here, over only $30\text{ minutes}$, cannot clearly distinguish between zero-order and first-order kinetics using $R^2$ alone. Both models describe this data almost equally well. The choice of pseudo-first-order kinetics in this investigation was based on the standard model reported in the literature for $\text{TiO}_2$ photocatalytic dye degradation when catalyst is in large excess (as is the case here). A longer reaction time, over which a first-order process would be expected to show curvature when plotted on a linear (non-logarithmic) scale while a  zero-order process would remain straight, would be needed to distinguish the two models more.
+At pH 4 and 6, the zero-order model fits similar or slightly better than the first-order model. At pH 2 and 8, the first-order model fits better than the zero order. At pH 7, the fits are very similar. So, the data from this 30-minute experiment cannot clearly distinguish between the two models using $R^2$ alone. I used the pseudo-first-order model because it is commonly used when the catalyst is in excess. Longer runs would help distinguish the models.
 
-$A_0$ was different across all pH as it shows how much dye was left in solution after adsorption. $\text{TiO}_2$'s surface attracts the positively charged dye more at higher pH. So more dye sticks to the $\text{TiO}_2$ surface during the dark stage at higher pH. This leaves less dye in solution by the time $A_0$ is measured. Therefore, $A_0$ was highest at pH 2 ($0.569\text{ AU}$) and lowest at pH 8 ($0.455\text{ AU}$).
+$A_0$ fell from $0.569\text{ AU}$ at pH 2 to $0.455\text{ AU}$ at pH 8. This suggests more dye adsorbed onto $\text{TiO}_2$ at higher pH during the dark stage.
+
+\subsection*{Preliminary pH 10 Result}
+
+The preliminary trial included pH 10, but the main investigation did not. At pH 10, mean absorbance fell from $0.431$ to $0.112\ \mathrm{AU}$ in 30 min. This is $74.01\%$ decolourisation. The gradient fitted to the mean transformed data was $0.04976\ \mathrm{min^{-1}}$ ($R^2=0.9736$), about twice the pH 8 mean rate constant.
+
+This is because of the alkaline fading discussed in the Background. No pH 10 dark/no-catalyst control was done to measure this effect separately. I therefore excluded pH 10 from the main comparison. 
+
+\begin{table}[H]\centering
+\caption{Preliminary pH 10 absorbance results and processed values}
+\begin{tabular}{ccccc}\toprule
+Time (min) & Mean absorbance (AU) & $A_t/A_0$ & Decolourisation (\%) & $\ln(A_0/A_t)$ \\
+\midrule
+0 & 0.431 & 1.000 & 0.00 & 0.000 \\
+5 & 0.374 & 0.868 & 13.23 & 0.142 \\
+10 & 0.292 & 0.677 & 32.25 & 0.389 \\
+15 & 0.198 & 0.459 & 54.06 & 0.778 \\
+20 & 0.145 & 0.336 & 66.36 & 1.089 \\
+25 & 0.123 & 0.285 & 71.46 & 1.254 \\
+30 & 0.112 & 0.260 & 74.01 & 1.348 \\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[H]\centering
+\caption{Individual preliminary pH 10 absorbance readings (AU)}
+\begin{tabular}{ccccc}\toprule
+Time (min) & Trial 1 & Trial 2 & Trial 3 & Mean \\
+\midrule
+0 & 0.446 & 0.419 & 0.428 & 0.431 \\
+5 & 0.389 & 0.358 & 0.375 & 0.374 \\
+10 & 0.309 & 0.275 & 0.292 & 0.292 \\
+15 & 0.213 & 0.181 & 0.200 & 0.198 \\
+20 & 0.158 & 0.132 & 0.145 & 0.145 \\
+25 & 0.137 & 0.110 & 0.122 & 0.123 \\
+30 & 0.125 & 0.099 & 0.112 & 0.112 \\
+\bottomrule\end{tabular}
+\end{table}
 
 \section*{Conclusion}
-The mean fitted rate constant increased from $0.00649\pm0.00021\ \mathrm{min^{-1}}$ at pH 2 to $0.02507\pm0.00063\ \mathrm{min^{-1}}$ at pH 8, a factor of approximately 3.86. Mean decolourisation after 30 min increased from $17.6\pm0.4\%$ to $51.0\pm2.0\%$. Higher pH was associated with faster absorbance loss. This result supports the hypothesis: the rate constant increased with pH across the whole range tested.
+The mean fitted rate constant increased from $0.00649\pm0.00021\ \mathrm{min^{-1}}$ at pH 2 to $0.02507\pm0.00063\ \mathrm{min^{-1}}$ at pH 8. This is an increase by a factor of $3.86\pm0.16$. Mean decolourisation after $30\text{ minutes}$ also rose, from $17.6\pm0.4\%$ to $51.0\pm2.0\%$. The results show faster absorbance loss at higher pH. This supports my hypothesis because $k$ increased at every pH tested.
 
-The largest increase between adjacent tested pH values was from pH 2 to pH 4, approximately $0.01008\ \mathrm{min^{-1}}$. As pH rises past $\text{TiO}_2$'s point of zero charge (around pH $5\text{--}6.5$), its surface turns more negative, attracting more of the positively charged dye and speeding up degradation. This is supported by literature on this exact reaction where crystal violet's breakdown rate by $\text{TiO}_2$ under UV was found to increase with pH (Guillard et al., 2003). The biggest jump in $k$ happens between pH 2 and 4. This may be because at pH 2 the TiO₂ surface is more strongly positively charged. This results in more electrostatic repulsion with the positively charged crystal violet molecules. As the pH increases towards the point of zero charge, this repulsion decreases,  allowing more  interaction between the dye and the TiO₂ surface.
+The increase is clear at every step. Each difference between neighbouring pH values is larger than the sum of the two SDs. The closest pair is pH 4 and pH 6. They differ by $0.00188\ \mathrm{min^{-1}}$. The sum of their SDs is $0.00106\ \mathrm{min^{-1}}$. With only three repeats, this gap is clear but not large.
 
-However, $\text{TiO}_2$'s point of zero charge was taken from literature, not measured for the actual powder used here, so the exact pH at which the surface flips charge is not confirmed for this investigation.
+The largest increase in $k$ was between pH 2 and 4 ($0.01008\ \mathrm{min^{-1}}$). At pH 2, the positively charged catalyst surface may repel the positively charged dye. As pH rises, this repulsion may weaken. Above the reported point of zero charge (about pH $6.8$), the surface is negative and may attract the dye.
 
-Besides surface charge, pH  affects photocatalysis in two other ways. First, more hydroxide ions are available at higher pH, and hydroxide ions are a direct source of the hydroxyl radicals that break down the dye. So a higher pH may increase radical formation on top of increasing dye adsorption. Secondly, the TiO₂ surface  becomes more hydroxylated (covered in -OH groups) at higher pH. This increases how reactive the surface is and how well it binds the dye. Both of these add to the electrostatic attraction already discussed.
+The initial absorbance $A_0$ also supports this. It fell from $0.569\text{ AU}$ at pH 2 to $0.455\text{ AU}$ at pH 8. Compared with the no-catalyst values in Table 8, about $8\%$ of the dye was lost in the dark at pH 2 and about $25\%$ at pH 8. This shows more dye adsorbing at higher pH.
+
+Studies on crystal violet and $\text{TiO}_2$ agree with my adsorption result. They only partly agree with my rate result. Creţescu and Lutic (2022) used $\text{TiO}_2$ P-25 ($0.1\text{ g dm}^{-3}$) under UV-A light. They found that almost $45\%$ of the dye was removed in the dark. They linked this to stronger adsorption on the negatively charged surface at higher pH. They also gave a point of zero charge of about pH $6.8$, the same as my literature value. Bendjabeur et al. (2017) studied gentian violet (crystal violet) on P25 and PC50 $\text{TiO}_2$ under $365\text{ nm}$ UV-A light. They got higher adsorption and faster degradation in alkaline medium. They reported slower degradation in acid medium, due to charge repulsion. My trend agrees with this.
+
+However, Creţescu and Lutic found similar degradation yields at pH 3 to 10 after 60 minutes ($82\%$ at pH 3 and $87\%$ at pH 10). My results show a large rise in $k$ with pH. The catalyst dose ($0.1\text{ g dm}^{-3}$ against my $2.0\text{ g dm}^{-3}$), light source and run length all differ from mine. Thus, I cannot say which of these causes the difference. I did not compare $k$ values because the conditions and measures are not the same.
+
+Surface charge alone does not explain the large jump from pH 2 to 4, because the surface is positive at both pH values. Chloride ions from the $\text{HCl}$ may also contribute. The solution at pH 2 contained $0.0100\ \mathrm{mol\,dm^{-3}}$ of $\text{Cl}^-$, compared with $1.0\times10^{-4}\ \mathrm{mol\,dm^{-3}}$ at pH 4. Chloride can scavenge hydroxyl radicals and lower $k$ (Guillard et al., 2003). Bendjabeur et al. (2017) found that that chloride, sulfate and nitrate at higher concentrations reduced adsorption and degradation of gentian violet on $\text{TiO}_2$. I do not know if $0.0100\ \mathrm{mol\,dm^{-3}}$ is high enough to have this effect. If chloride did lower $k$, the true rise from pH 2 to 8 would be smaller than $3.86$. I did not test this.
+
+I did not measure the point of zero charge of the $\text{TiO}_2$ powder used. Therefore, the exact pH at which its surface changes charge is unknown in this investigation.
+
+Surface charge is not the only way pH may affect photocatalysis. Higher pH means more hydroxide ions are present. These can help form hydroxyl radicals, which react with the dye. The $\text{TiO}_2$ surface may also have more $-\text{OH}$ groups at higher pH. This could make the surface more reactive and help it bind the dye. These effects may add to electrostatic attraction. My data cannot separate these effects.
+
+This conclusion applies only to pH 2 to 8. In the preliminary trial at pH 10, absorbance fell by $74.0\%$ in 30 minutes, with a fitted rate constant of about $0.050\ \mathrm{min^{-1}}$, which is about twice the pH 8 value. I excluded it. Bendjabeur et al. (2017) reported the highest degradation on P25 at pH 10, so part of my pH 10 rate may be real photocatalysis.} I cannot say whether the rise continues above pH 8.
 
 \section*{Evaluation}
 
 \subsection*{Strengths}
 
-Two control experiments directly supported the validity of the main results. A preliminary dark-adsorption trial (Table 7) confirmed that absorbance stabilised by $30\text{ minutes}$ ($0.620\text{ AU}$ at $t = 0$, falling to $0.521\text{ AU}$ at $t = 30\text{ min}$, then changing negligibly to $0.520\text{--}0.521\text{ AU}$ by $t = 40\text{ min}$), justifying the chosen dark-stage duration. A photolysis control (dye under UV, no $\text{TiO}_2$) at every pH showed only $0.97\text{--}1.98\%$ absorbance loss over $30\text{ minutes}$ (Table 8)---far smaller than the $17.6\text{--}51.0\%$ degradation measured with $\text{TiO}_2$ present---confirming that the main results reflect photocatalysis rather than direct photolysis of the dye by UV light alone.
+The dark-adsorption test showed that absorbance stabilised after 30 minutes (Table 7). This supports the chosen dark-stage time. The no-catalyst UV control showed only 0.97–1.98\% absorbance loss, compared with $17.6\text{--}51.0\%$ when $\text{TiO}_2$ was present (Table 8 to table 19). This suggests direct photolysis had little effect.
 
-pH was set using calculated volumes of $\text{HCl}$ or $\text{NaOH}$ of known concentration (Table 6), rather than estimated by eye, and was continuously monitored with a pH meter throughout irradiation, with no measurable drift observed at any pH. This rules out pH change during a run as a source of error and means the stated pH for each run can be trusted throughout, not just at the start.
+The pH was adjusted with known acid or base volumes and monitored throughout irradiation. No change beyond the meter uncertainty was observed.
 
 \subsection*{Weaknesses}
 
-High $R^2$ values ($0.97\text{--}0.99$) support a good linear fit for the pseudo-first-order model, but do not independently prove the reaction is pseudo-first-order. Fitting the same data to a zero-order model ($A_t$ vs.\ $t$) gave $R^2$ values of equal or higher quality at three of the five pH values tested (pH 4, 6, and 7), meaning this data cannot clearly distinguish between zero-order and first-order kinetics using $R^2$ alone. The choice of pseudo-first-order kinetics rests on it being the standard model reported for $\text{TiO}_2$ photocatalysis with catalyst in excess, not on this data conclusively ruling out alternatives.
+The first-order plots had high $R^2$ values ($0.97$–$0.99$), but the zero-order model fit as well or better at pH 4, 6 and 7. The 30-minute data therefore cannot identify the reaction order from $R^2$ alone.
 
-Different amounts of acid or base were added to reach each target pH (Table 6), and the volumes required were not equal across pH: $5.00\text{ cm}^3$ of $\text{HCl}$ was needed at pH 2, compared with only $0.20\text{ cm}^3$ at pH 6 and none at pH 7. This means the solutions were not identical in every respect except pH---pH 2 also contained far more added ions than pH 6 or 7---so any difference in $k$ between these values could, in principle, reflect this difference in ionic content rather than pH alone, a possibility not separated from the main pH effect in this investigation.
+The acid and base volumes differed between pH values (Table 6). The pH 2 solution therefore had more added ions than the pH 6 or 7 solutions. This may have affected $k$, so pH was not the only difference between solutions.
+
+The solutions were not buffered, and pH was set before $\text{TiO}_2$ was added. At pH 6 and 8 only about $10^{-7}$ mol of acid or base was used. The $\text{TiO}_2$ surface can take up $\text{H}^+$ or $\text{OH}^-$ and shift the pH. I monitored pH during irradiation and saw no change beyond $\pm0.1$. 
+pH was recorded before $\text{TiO}_2$ was added. During irradiation the meter was in the beaker and showed no change beyond ±0.1. But I did not record the pH of the suspension immediately after $\text{TiO}_2$ addition so the  starting pH of each run may differ from the target.
+
+I assumed absorbance is proportional to concentration (Beer--Lambert law). The highest absorbance was $0.62$ AU, which is within the usual linear range. I did not check this with a calibration at each pH. The dye spectrum may also shift slightly with pH. Either would change $\ln(A_0/A_t)$ and so $k$.
+
+I did not measure the lamp intensity. The lamp distance was fixed, but the intensity could differ between runs, and it was not checked. This would add to the spread between repeats.
 
 \subsection*{Missing Controls}
 
-Three further experiments would have strengthened the mechanistic conclusions but were not carried out. A dark, no-$\text{TiO}_2$ control at pH 10 would isolate alkaline hydrolysis from photocatalysis. A direct measurement of this specific $\text{TiO}_2$ powder's point of zero charge (for example, by monitoring zeta potential as a function of pH) would confirm the mechanistic explanation for the pH $2\text{--}8$ trend, which currently relies on a literature value measured for a different $\text{TiO}_2$ sample. A full-spectrum scan taken at intervals during irradiation, rather than absorbance at the single wavelength of $589.3\text{ nm}$, would confirm that degradation products do not themselves absorb at this wavelength, and so that absorbance loss genuinely reflects loss of the parent dye.
+Three further experiments would have strengthened the mechanistic conclusions. A dark, no-$\text{TiO}_2$ control at pH 10 would isolate alkaline hydrolysis from photocatalysis. A direct measurement of this specific $\text{TiO}_2$ powder's point of zero charge would confirm the mechanistic explanation for the pH $2\text{--}8$ trend. This currently relies on a literature value measured for a different $\text{TiO}_2$ sample. A full-spectrum scan taken at intervals during irradiation, rather than absorbance at the single wavelength of $589.3\text{ nm}$, would confirm that degradation products do not themselves absorb at this wavelength.
 
 \begin{table}[H]
     \centering
@@ -834,11 +828,11 @@ Three further experiments would have strengthened the mechanistic conclusions bu
         \toprule
         Source & Evidence & Likely cause \\
         \midrule
-        Spread between trial $k$ values at pH 6 & $\text{SD} = 0.00087\text{ min}^{-1}$, versus $0.00019\text{--}0.00063\text{ min}^{-1}$ at pH 2, 4, 7, 8 & pH 6 lies closest to $\text{TiO}_2$'s point of zero charge, where small real pH variation (within $\pm 0.1$) produces a larger change in surface charge and adsorption than at pH values further from this point \\
+        Spread between trial $k$ values at pH 6 &
+        SD = 0.00087 min$^{-1}$, versus 0.00019--0.00063 min$^{-1}$ at pH 2, 4, 7 and 8 &
+        Ordinary random error in sampling, centrifuging and timing. The pH meter uncertainty cannot explain all of it. Between pH 6 and 7, $k$ changes by about 0.0038 min$^{-1}$ per pH unit. A change of $\pm0.1$ pH gives only about $\pm0.0004$ min$^{-1}$, which is less than half the SD. \\
         \midrule
-        Regression scatter within individual trials & Regression standard error (e.g.\ $0.00089\text{ min}^{-1}$ at pH 4) larger than the between-trial SD ($0.00019\text{ min}^{-1}$) & Normal scatter in absorbance readings around the best-fit line within a single run \\
-        \midrule
-        General pipetting/timing/centrifuging variation between repeats & Reflected in SD of $0.00019\text{--}0.00087\text{ min}^{-1}$ across all pH & Ordinary variation in manual technique between independently repeated runs \\
+        General pipetting/timing/centrifuging variation between repeats & Shown in SD of $0.00019\text{--}0.00087\text{ min}^{-1}$ across all pH & Normal variation in technique between runs \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -852,50 +846,57 @@ Three further experiments would have strengthened the mechanistic conclusions bu
         \toprule
         Source & Effect & Quantified impact \\
         \midrule
-        Sample withdrawal ($18\text{ cm}^3$ removed per run from t=5 to t=30 min as t=0 wasn't irradiated) & $\text{TiO}_2$ mass and liquid depth both decrease as the run progresses; two opposing effects on irradiance that do not cancel out & $\text{TiO}_2$ mass: $0.20\text{ g} \rightarrow 0.164\text{ g}$ ($18\%$ loss); liquid depth: $3.5\text{ cm} \rightarrow 2.9\text{ cm}$ ($18\%$ loss) \\
+        Sample withdrawal ($18\text{ cm}^3$ removed per run from t=5 to t=30 min as t=0 wasn't irradiated) & $\text{TiO}_2$ mass and liquid depth both decrease as the run progresses; two opposing effects on irradiance that don't cancel out & $\text{TiO}_2$ mass: $0.20\text{ g} \rightarrow 0.164\text{ g}$ ($18\%$ loss); liquid depth: $3.5\text{ cm} \rightarrow 2.9\text{ cm}$ ($18\%$ loss) \\
         \midrule
-        Chloride ions from $\text{HCl}$ (pH 2, 4, 6 only) & May scavenge hydroxyl radicals, suppressing photocatalysis & $1.00 \times 10^{-3}\text{ mol}$ at pH 2, $1.00 \times 10^{-5}\text{ mol}$ at pH 4, $1.00 \times 10^{-7}\text{ mol}$ at pH 6; zero at pH $7\text{--}8$ ($\text{NaOH}$ used instead)---a four order-of-magnitude decrease from pH 2 to 6 \\
+        Chloride ions from $\text{HCl}$ (pH 2, 4, 6 only) & May scavenge hydroxyl radicals, suppressing photocatalysis & $1.00 \times 10^{-3}\text{ mol}$ at pH 2, $1.00 \times 10^{-5}\text{ mol}$ at pH 4, $1.00 \times 10^{-7}\text{ mol}$ at pH 6; zero at pH $7\text{--}8$ ($\text{NaOH}$ used instead). This is a four order-of-magnitude decrease from pH 2 to 6 \\
         \midrule
-        Room temperature not actively controlled & UV lamp may warm the solution; reaction rate is temperature-sensitive & Recorded at start/end only; no mid-run profile, though no large start-to-end change was reported \\
+        Room temperature not actively controlled & UV lamp may warm the solution; reaction rate is temperature-sensitive & Recorded at start/end only; though no large start-to-end change was reported \\
         \midrule
-        Single-wavelength measurement ($589.3\text{ nm}$) & Assumes degradation products do not absorb at this wavelength & Not tested directly; would affect all pH similarly \\
+        Single-wavelength measurement ($589.3\text{ nm}$) & Assumes degradation products do not absorb at this wavelength & Not tested directly, but would affect all pH similarly \\
         \midrule
-        $1\text{ cm}^3$ transfer uncertainty & Working solution concentration less precise than instrument uncertainty alone suggests & $5.72\%$ uncertainty, from using a $10\text{ cm}^3$ cylinder and dropper rather than a pipette \\
+        $1\text{ cm}^3$ transfer uncertainty & Solution concentration less precise than instrument uncertainty alone suggests & $5.72\%$ in starting concentration. This cancels in $k$, so it affects only the absolute $A_0$ (observed spread $1.7\%$) \\
         \bottomrule
     \end{tabular}
 \end{table}
 
 \subsection*{Three Most Significant Limitations}
 
-\textbf{1. Chloride ions from $\text{HCl}$ (pH 2, 4, 6 only).} Ranked highest because it could systematically affect the trend itself, not just its precision. If chloride suppresses photocatalysis, the effect is largest at pH 2 ($1.00 \times 10^{-3}\text{ mol Cl}^-$) and essentially zero by pH 6 ($1.00 \times 10^{-7}\text{ mol}$) and pH $7\text{--}8$ (none). This acts in the same direction as the observed trend---suppressing $k$ most at the pH where $k$ is already lowest---meaning the true pH-driven increase in $k$ from 2 to 8 could be larger than measured here.
+\textbf{1. Chloride ions from HCl (pH 2, 4 and 6 only).}
+Ranked highest because it could change the trend itself. The HCl added $0.0100\ \mathrm{mol\,dm^{-3}}$ of $\text{Cl}^-$ at pH 2, $1.0\times10^{-4}\ \mathrm{mol\,dm^{-3}}$ at pH 4 and $1.0\times10^{-6}\ \mathrm{mol\,dm^{-3}}$ at pH 6. Solutions at pH 7 and 8 had none. Chloride may react with hydroxyl radicals and holes, so it may lower $k$. If it does, $k$ at pH 2 was measured too low. $k$ at pH 4 was measured slightly too low. $k$ at pH 6 to 8 was not affected. Correcting for this would raise $k$ at pH 2. The true increase from pH 2 to pH 8 would then be smaller than the measured factor of 3.86. The jump from pH 2 to pH 4 is the part most at risk. From pH 4 to 8, the chloride difference is at least 100 times smaller, so that part of the trend is much less likely to be affected. 
 
-\textbf{2. Single-wavelength absorbance measurement.} Ranked second because, like chloride, it could bias every $k$ value in the same direction (underestimating true degradation if products absorb at $589.3\text{ nm}$), but unlike chloride, this effect is expected to be roughly similar at every pH, since it depends on the chemistry of the breakdown products rather than pH-specific conditions. It is more likely to shift all $k$ values by a similar amount than to distort the comparison between pH values.
+\textbf{2. Single-wavelength absorbance measurement.} Ranked second because it could bias every $k$ value in the same direction (underestimating true degradation if products absorb at $589.3\text{ nm}$). Unlike chloride, this effect is expected similar at every pH as it depends on the chemistry of the products rather than pH conditions. It is likely to shift all $k$ values by a similar amount.
 
-\textbf{3. No direct measurement of this $\text{TiO}_2$ powder's point of zero charge.} Ranked third because it affects the strength of the mechanistic explanation rather than the $k$ values themselves. The interpretation of why $k$ increases with pH rests on a literature point of zero charge (pH $5\text{--}6.5$) for a different $\text{TiO}_2$ sample, not one confirmed for the powder actually used. The trend in $k$ is well-supported regardless, but the specific mechanistic claim tying it to this exact literature value is not independently confirmed.
+\textbf{3. No measurement of this $\text{TiO}_2$ powder's point of zero charge.} Ranked third because it affects the mechanistic explanation. The interpretation of why $k$ increases with pH is based on a literature point of zero charge (around pH $6.8$) for a different $\text{TiO}_2$ sample. 
 
 \subsection*{Improvements}
 
 \begin{itemize}
-    \item \textbf{For the chloride confound (limitation 1):} Repeat pH 2 using an equivalent concentration of a non-chloride acid, such as dilute nitric acid ($\text{HNO}_3$), and compare the resulting $k$ to the $\text{HCl}$-adjusted value. A difference between the two would confirm chloride scavenging and allow its size to be quantified directly.
-    \item \textbf{For the single-wavelength assumption (limitation 2):} Record a full UV-Vis spectrum at intervals during irradiation, rather than absorbance at only $589.3\text{ nm}$, to check directly whether new absorbing species appear as the dye breaks down.
-    \item \textbf{For the unmeasured point of zero charge (limitation 3):} Measure the point of zero charge of the specific $\text{TiO}_2$ powder used, for example by monitoring how its zeta potential changes with pH, so the mechanistic explanation can be tied to a confirmed value for this exact sample rather than a literature value for a different one.
-    \item \textbf{For the sample withdrawal effect (Table 24):} Use six identical, separate reaction vessels per pH, each containing the full $100\text{ cm}^3$ solution and $0.20\text{ g}$ $\text{TiO}_2$, withdrawing one complete vessel at each time point rather than repeatedly sampling from a single beaker. This keeps $\text{TiO}_2$ mass and liquid depth constant and identical at every time point, removing the effect entirely.
-    \item \textbf{For temperature (Table 24):} Control temperature using a water bath, and record it at every sampling interval rather than only at the start and end of each run.
-    \item \textbf{For the $1\text{ cm}^3$ transfer uncertainty (Table 24):} Use a micropipette for this transfer, which would reduce the $5.72\%$ uncertainty well below what a measuring cylinder and dropper can achieve.
+    \item \textbf{For the chloride confound (limitation 1):} Repeat pH 2 and pH 4 with $\text{HCl}$, with $\text{HNO}_3$ and with $\text{H}_2\text{SO}_4$, at the same pH. If $k$ is similar for all three, an anion effect is likely but not one specific to chloride. If $k$ is higher with $\text{HNO}_3$ than with $\text{HCl}$, chloride is the likely cause. 
+    \item \textbf{For the single-wavelength assumption (limitation 2):} Record a full UV-Vis spectrum at intervals during irradiation, rather than absorbance at only $589.3\text{ nm}$.
+    \item \textbf{For the unmeasured point of zero charge (limitation 3):} Measure the point of zero charge of the specific $\text{TiO}_2$ powder used by seeing how its zeta potential changes with pH. 
+    \item \textbf{For the sample withdrawal effect (Table 25):} Use six identical, separate reaction vessels per pH, each containing the full $100\text{ cm}^3$ solution and $0.20\text{ g}$ $\text{TiO}_2$. Withdraw one complete vessel at each time point. This keeps $\text{TiO}_2$ mass and liquid depth constant and identical at every time point.
+    \item \textbf{For temperature (Table 25):} Control temperature using a water bath. Record temperature at every sampling interval rather than only at the start and end of each run.
+    \item \textbf{For the pH of the suspension:} Measure pH after adding $\text{TiO}_2$ and after dark adsorption. Adjust again if it has moved.
+    \item \textbf{For Beer--Lambert linearity:} Measure a calibration curve of absorbance against concentration at the lowest and highest pH.
+    \item \textbf{For lamp intensity:} Measure the irradiance at the solution surface with a UV meter before each run.
+    \item \textbf{For the $1\text{ cm}^3$ transfer uncertainty (Table 25):} Use a micropipette for this. This would reduce the spread in the starting concentration and in $A_0$ between runs. It would not change $k$.
 \end{itemize}
 
 
 \section*{References}
-Lettieri, S., Pavone, M., Fioravanti, A., Santamaria Amato, L., & Maddalena, P. (2021). Charge Carrier Processes and Optical Properties in \(\text{TiO}_{2}\) and \(\text{TiO}_{2}\)-Based Heterojunction Photocatalysts: A Review. Materials, 14(7), 1645. https://doi.org/10.3390/ma14071645
 
-Crystal violet hydroxide reaction: Kinetics of Crystal Violet, Flinn Scientific, publication no. 7644, \url{https://coachbenner.weebly.com/uploads/8/7/7/8/87780272/05_crystal_violet_fading_kinetics_lab.pdf}.
+Flinn Scientific. (2013). \textit{Kinetics of Crystal Violet Fading} (Publication No. 7644). \url{https://www.flinnsci.com/media/1030075/cf_7644s_kinetics_of_crystal_violet_fading-r.pdf}
 
-Chen, F., Zhao, J. and Hidaka, H. (2003). Adsorption factor and photocatalytic degradation of dye-constituent aromatics on the surface of TiO$_2$ in the presence of phosphate anions. \emph{Research on Chemical Intermediates}, 29, 733--748. \url{https://link.springer.com/article/10.1163/156856703322601744}.
+Guillard, C., Lachheb, H., Houas, A., Ksibi, M., Elaloui, E., \& Herrmann, J.-M. (2003). Influence of chemical structure of dyes, of pH and of inorganic salts on their photocatalytic degradation by TiO$_2$: Comparison of the efficiency of powder and supported TiO$_2$. \textit{Journal of Photochemistry and Photobiology A: Chemistry, 158}(1), 27--36. \url{https://doi.org/10.1016/S1010-6030(03)00016-9}
 
-Guillard, C., Lachheb, H., Houas, A., Ksibi, M., Elaloui, E., \& Herrmann, J.-M. (2003). Influence of chemical structure of dyes, of pH and of inorganic salts on their photocatalytic degradation by $\text{TiO}_2$: Comparison of the efficiency of powder and supported $\text{TiO}_2$. \textit{Journal of Photochemistry and Photobiology A: Chemistry}, 158, 27--36. \url{https://doi.org/10.1016/S1010-6030(03)00016-9}
+Khezrianjoo, S., Lee, J., Kim, K.-H., \& Kumar, V. (2019). Eco-toxicological and kinetic evaluation of TiO$_2$ and ZnO nanophotocatalysts in degradation of organic dye. \textit{Catalysts, 9}(10), 871. \url{https://doi.org/10.3390/catal9100871}
 
-Lettieri, S., Pavone, M., Fioravanti, A., Santamaria Amato, L., \& Maddalena, P. (2021). Charge Carrier Processes and Optical Properties in $\text{TiO}_2$ and $\text{TiO}_2$-Based Heterojunction Photocatalysts: A Review. \textit{Materials}, 14(7), 1645. \url{https://doi.org}
+Lettieri, S., Pavone, M., Fioravanti, A., Santamaria Amato, L., \& Maddalena, P. (2021). Charge carrier processes and optical properties in TiO$_2$ and TiO$_2$-based heterojunction photocatalysts: A review. \textit{Materials, 14}(7), 1645. \url{https://doi.org/10.3390/ma14071645}
 
-Maleki, F., Di Liberto, G., \& Pacchioni, G. (2023). pH- and facet-dependent surface chemistry of $\text{TiO}_2$ in aqueous environment from first principles. \textit{ACS Applied Materials \& Interfaces}, 15(8), 11216--11224. \url{https://doi.org/10.1021/acsami.2c19273}
+Bendjabeur, S., Zouaghi, R., Kaabeche, O. N. H., & Sehili, T. (2017). Parameters affecting adsorption and photocatalytic degradation behavior of gentian violet under UV irradiation with several kinds of TiO2 as a photocatalyst. International Journal of Chemical Reactor Engineering, 15(4), 20160206. https://doi.org/10.1515/ijcre-2016-0206
+
+Creţescu, I., & Lutic, D. (2022). Advanced removal of crystal violet dye from aqueous solutions by photocatalysis using commercial products containing titanium dioxide. Comptes Rendus. Chimie, 25(S3), 39–50. https://doi.org/10.5802/crchim.150
+
+ChemicalBook. (n.d.). Crystal violet (CAS 548-62-9): Chemical properties. 
 
 \end{document}
